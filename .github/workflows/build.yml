@@ -1,4 +1,4 @@
-name: Build iOS deb
+name: Build iOS deb (0.1.12 neutral lens)
 on:
   workflow_dispatch:
     inputs:
